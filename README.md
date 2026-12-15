@@ -62,29 +62,29 @@ O princípio que guiou o desenho foi a simplicidade, tanto para quem administra 
 
 ## Veja funcionando
 
-Os vídeos abaixo foram gravados para este portfólio. Eles usam o painel real do projeto com dados inventados e uma API simulada. As telas de celular são ilustrações, e as respostas do assistente foram roteirizadas para a gravação. Clique na miniatura para abrir o vídeo.
+Os vídeos abaixo foram gravados para este portfólio. Eles usam o painel real do projeto com dados inventados e uma API simulada. As telas de celular são ilustrações, e as respostas do assistente foram roteirizadas para a gravação. Os vídeos tocam aqui mesmo, e um clique na animação abre o arquivo MP4 em qualidade maior.
 
 ### 1. Da portaria ao aviso no celular
 
-<a href="docs/videos/01-da-portaria-ao-aviso.mp4"><img src="docs/videos/miniaturas/01.jpg" alt="Miniatura do vídeo 1: registro de uma encomenda no painel e a mensagem de aviso no celular do morador" width="560"></a>
+<a href="docs/videos/01-da-portaria-ao-aviso.mp4"><img src="docs/videos/01-da-portaria-ao-aviso.webp" alt="Vídeo 1: registro de uma encomenda no painel e a mensagem de aviso no celular do morador" width="720"></a>
 
 Vídeo 1 (1:31). Quem trabalha no ponto de recebimento registra uma encomenda, o nome do morador vem do cadastro e o aviso chega ao celular dele.
 
 ### 2. Perguntando ao assistente pelo celular
 
-<a href="docs/videos/02-assistente-no-celular.mp4"><img src="docs/videos/miniaturas/02.jpg" alt="Miniatura do vídeo 2: conversa do morador com o assistente de encomendas" width="560"></a>
+<a href="docs/videos/02-assistente-no-celular.mp4"><img src="docs/videos/02-assistente-no-celular.webp" alt="Vídeo 2: conversa do morador com o assistente de encomendas" width="720"></a>
 
 Vídeo 2 (0:53). O morador pergunta o que chegou e faz uma pergunta de acompanhamento. O assistente responde com os dados da planilha e lembra do que foi dito antes na conversa.
 
 ### 3. Entregando a encomenda e cadastrando moradores
 
-<a href="docs/videos/03-retirada-e-moradores.mp4"><img src="docs/videos/miniaturas/03.jpg" alt="Miniatura do vídeo 3: baixa de uma retirada e cadastro de um novo morador no painel" width="560"></a>
+<a href="docs/videos/03-retirada-e-moradores.mp4"><img src="docs/videos/03-retirada-e-moradores.webp" alt="Vídeo 3: baixa de uma retirada e cadastro de um novo morador no painel" width="720"></a>
 
 Vídeo 3 (1:32). A retirada fica registrada com o nome de quem levou, o histórico e os números do painel se atualizam e um novo morador entra no cadastro.
 
 ### 4. O olhar do gestor: relatório e encomendas paradas
 
-<a href="docs/videos/04-relatorio-do-gestor.mp4"><img src="docs/videos/miniaturas/04.jpg" alt="Miniatura do vídeo 4: relatório do gestor com as encomendas paradas e o lembrete ao morador" width="560"></a>
+<a href="docs/videos/04-relatorio-do-gestor.mp4"><img src="docs/videos/04-relatorio-do-gestor.webp" alt="Vídeo 4: relatório do gestor com as encomendas paradas e o lembrete ao morador" width="720"></a>
 
 Vídeo 4 (1:19). O relatório da operação, a lista de encomendas esquecidas, o envio por e-mail e o lembrete automático ao morador.
 
