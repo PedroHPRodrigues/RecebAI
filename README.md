@@ -254,14 +254,6 @@ Para o escopo de um projeto de faculdade, o RecebAI entregou o que se propôs.
 
 O que o projeto indica, e que ainda precisa ser medido em uso real, é a redução de extravios e de viagens perdidas ao balcão.
 
-## Próximos passos
-
-1. Instalar o n8n em um servidor próprio, o que se chama self-hosted. Pode ser em um servidor local ou em um VPS, que é um servidor virtual alugado a baixo custo, com Docker, um programa que empacota o sistema para rodar do mesmo jeito em qualquer máquina. Isso acaba com o limite de 14 dias das contas de teste.
-2. Mapear as prateleiras do galpão. O sistema geraria e imprimiria etiquetas com a prateleira de cada pacote, para o atendente achá-lo ainda mais rápido.
-3. Expandir o modelo piloto para outras associações de moradores e ONGs, buscando apoio institucional para cobrir os custos iniciais.
-
----
-
 ## Minha participação
 
 Participei ativamente destes pontos do projeto:
@@ -293,7 +285,3 @@ Para reproduzir o backend, algumas coisas que deram trabalho:
 - o nó que grava na planilha deve ler os campos com `$('Prepare Data').first().json.campo`, e não com `$json.campo`;
 - a Evolution API 2.3.7 recebe o envio de mensagem no formato `{ "number": "...", "text": "..." }`;
 - o webhook da Evolution API é configurado com um `POST` em `/webhook/set/NOME_DA_INSTANCIA`.
-
-## Dados pessoais
-
-O cadastro guarda nome, CPF e celular dos moradores. Neste repositório e nos vídeos aparecem só dados inventados. Em uso real, o acesso ao painel e à planilha precisa ficar restrito a quem administra o local, e as credenciais dos serviços devem ficar no cofre de credenciais do n8n, e não dentro dos arquivos dos fluxos.
